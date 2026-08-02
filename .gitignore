@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Sync scratch (temporary clones created by scripts/sync-from-upstream.sh)
+/tmp-mattpocock-sync-*
